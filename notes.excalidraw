@@ -113,6 +113,142 @@
       "originalText": "Example: n = 5\n\n[ 1 | 2 | 3 | 4 | 5 ]\n         ↓  3. std::reverse\n[ 5 | 4 | 3 | 2 | 1 ]\n\n4. Print values with spaces,\n    then a newline.\n\nReverse swaps opposite ends inward.",
       "autoResize": true,
       "lineHeight": 1.25
+    },
+    {
+      "id": "Axo-fgM2wmaI9lHe2zER_",
+      "type": "freedraw",
+      "x": 243.0776138305664,
+      "y": 628.9410400390625,
+      "width": 0.0001,
+      "height": 0.0001,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aA",
+      "roundness": null,
+      "seed": 828087937,
+      "version": 3,
+      "versionNonce": 1868475439,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798816842987,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0001,
+          0.0001
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        0.0001,
+        0.0001
+      ]
+    },
+    {
+      "id": "WKuU4MkP_GzmUSBAqhLGX",
+      "type": "freedraw",
+      "x": 42.280738830566406,
+      "y": 723.2066650390625,
+      "width": 0.24609375,
+      "height": 0.00390625,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aB",
+      "roundness": null,
+      "seed": 1509338223,
+      "version": 5,
+      "versionNonce": 958541519,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798816843774,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -0.24609375,
+          0.00390625
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        -0.24609375,
+        0.00390625
+      ]
+    },
+    {
+      "id": "BWXFOjcsjqANqvMA_PNp0",
+      "type": "freedraw",
+      "x": 40.499488830566406,
+      "y": 700.4644775390625,
+      "width": 0.0001,
+      "height": 0.0001,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "aC",
+      "roundness": null,
+      "seed": 1306807681,
+      "version": 3,
+      "versionNonce": 1088179503,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798816844254,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0001,
+          0.0001
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        0.0001,
+        0.0001
+      ]
     }
   ],
   "appState": {
